@@ -1,50 +1,100 @@
-# Welcome to your Expo app 👋
+# FitTrack Pro – Fitness & Diet App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+FitTrack Pro is a comprehensive fitness and diet tracking application designed to help users monitor their daily health metrics, including workouts, water intake, and meals. Built with modern web technologies and optimized for mobile devices.
 
-## Get started
+## 🚀 Getting Started
 
-1. Install dependencies
+Follow these instructions to run the project locally.
 
-   ```bash
-   npm install
-   ```
+### Installation
 
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+Install the necessary dependencies:
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Run the App
 
-## Learn more
+Start the development server:
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+npx expo start
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## ✨ Features
 
-## Join the community
+### 📊 Dashboard
+A centralized hub that provides a quick overview of your daily progress.
+- **Activity Summary**: View calories burned and water consumed at a glance.
+- **Quick Actions**: Easy access to log workouts, meals, and water.
 
-Join our community of developers creating universal apps.
+### 🏋️ Workout Tracker
+Log and monitor your physical activities.
+- **Custom Workouts**: Record different types of exercises (Cardio, Strength, Flexibility, etc.).
+- **Detailed Metrics**: Track duration and calories burned for each session.
+- **History**: View a log of your past workouts.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### 💧 Water Tracker
+Stay hydrated with specific daily goals.
+- **Daily Goal**: Set a personal water intake target (e.g., 2000ml).
+- **Visual Progress**: Dynamic progress bar (or ring) showing current hydration level.
+- **Quick Add**: One-tap buttons to add standard water amounts (e.g., 250ml, 500ml).
+
+### 🥗 Meal Tracker
+Manage your diet and caloric intake.
+- **Food Logging**: Log breakfast, lunch, dinner, and snacks.
+- **Calorie Counting**: Track total calories consumed vs. your daily allowance.
+- **Meal Details**: Record food item names and their estimated caloric value.
+
+### 📈 Weekly Report
+Analyze your long-term trends.
+- **Analytics Charts**: Visual graphs displaying calories burned and workout frequency over the last 7 days.
+- **Performance Review**: Compare current performance against weekly goals.
+
+### 👤 Profile Management
+Personalize your app experience.
+- **User Stats**: Manage personal details like height, weight, and age.
+- **Goal Setting**: Customize daily calorie and hydrations goals.
+- **Notifications**: Toggle reminders for workouts and hydration.
+
+### 🔔 Smart Notifications
+Never miss a workout or a glass of water.
+- **Workout Reminders**: Scheduled alerts to remind you to exercise.
+- **Hydration Alerts**: Timely reminders to drink water throughout the day.
+
+## Project Structure
+
+```
+fittrack-pro/
+├── .expo/              # Expo development files
+├── app/                # Main application source
+│   ├── (tabs)/         # Tab navigation screens
+│   ├── src/            # Reusable components and hooks
+│   ├── _layout.tsx     # Root layout definition
+│   ├── global.css      # Global styles
+│   └── index.tsx       # Entry point
+├── assets/             # Images and fonts
+├── node_modules/       # Project dependencies
+├── .gitignore          # Git ignore configuration
+├── app.json            # Expo app configuration
+├── babel.config.js     # Babel configuration
+├── metro.config.js     # Metro bundler configuration
+├── package.json        # Project metadata and scripts
+├── tailwind.config.js  # Tailwind CSS configuration
+└── tsconfig.json       # TypeScript configuration
+```
+
+## 🛠 Technologies Used
+
+This project exploits a modern React Native stack to ensure performance and a great developer experience.
+
+- **Framework**: [React Native](https://reactnative.dev/) with [Expo](https://expo.dev/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Navigation**: [Expo Router](https://docs.expo.dev/router/introduction/) (File-based routing)
+- **Styling**: [NativeWind](https://www.nativewind.dev/) (Tailwind CSS for React Native)
+- **State Management**: React Context API
+- **Local Storage**: [AsyncStorage](https://react-native-async-storage.github.io/async-storage/)
+- **Charts**: [React Native Chart Kit](https://github.com/indiespirit/react-native-chart-kit)
+- **Notifications**: [Expo Notifications](https://docs.expo.dev/versions/latest/sdk/notifications/)
+
